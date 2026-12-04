@@ -406,6 +406,7 @@ void AddControlFlowConditionPass::runOnOperation() {
       "chunk_gated_delta_rule_bwd_kernel_dhu_blockdim64",
       "chunk_gated_delta_rule_fwd_h_blockdim128_fused",
       "_swa_bwd_dkdv_kernel",
+      "simplicial_bwd_kv2q_kernel"
   };
   // The normal preload scheme is enabled for every kernel that is not
   // blacklisted. The cross core pattern is still analyzed and reported, but
